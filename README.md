@@ -175,7 +175,7 @@ agent_cs/
 │  ├─ orders.db            # SQLite 库
 │  └─ vectors.npz          # 50 条向量缓存
 └─ results/
-   ├─ metrics.jsonl        # 小票账本（当前 105 行）
+   ├─ metrics.jsonl        # 小票账本（当前 106 行）
    ├─ stress_round1.json   # 第 1 轮压测原始 50 条（加锁前）
    └─ stress_round2.json   # 第 2 轮压测原始 50 条（加锁后）
 ```

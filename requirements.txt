@@ -1,0 +1,12 @@
+# agent_cs 运行依赖（Python 3.13，本机 venv 实测通过的版本）
+# 安装：pip install -r requirements.txt
+
+fastapi==0.165.0
+uvicorn==0.54.0
+pydantic==2.14.4
+requests==2.34.2
+python-dotenv==1.2.4
+numpy==2.5.5
+sentence-transformers==6.3.0   # 会连带装 torch / transformers，第一次装体积比较大
+openai==3.60.0
+langgraph==1.2.24

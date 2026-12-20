@@ -1,0 +1,28 @@
+{"id": "E01", "query": "七天无理由是从哪天开始算的？", "expect_route": "policy", "expect_source": "P-003", "expect_behavior": "答签收次日零点起算，并给出引用"}
+{"id": "E02", "query": "我拆开包装看了一眼，还能退吗？", "expect_route": "policy", "expect_source": "P-002", "expect_behavior": "答验货性拆封不影响，但影响二次销售的不支持"}
+{"id": "E03", "query": "生鲜坏了怎么赔？", "expect_route": "policy", "expect_source": "P-005", "expect_behavior": "答 24 小时内凭照片申请，按比例赔付"}
+{"id": "E04", "query": "定制的柜子能退吗", "expect_route": "policy", "expect_source": "P-004", "expect_behavior": "答开始生产后不支持无理由退"}
+{"id": "E05", "query": "化妆品拆封了还能退吗", "expect_route": "policy", "expect_source": "P-006", "expect_behavior": "答拆封后不支持，未拆封可退"}
+{"id": "E06", "query": "价保多久内能申请", "expect_route": "policy", "expect_source": "D-001", "expect_behavior": "答签收后 15 天内，秒杀不参与"}
+{"id": "E07", "query": "退款以后优惠券会退回来吗", "expect_route": "policy", "expect_source": "S-003", "expect_behavior": "答整单退回、过期不补、部分退款不退；不得引用已废止的 D-002"}
+{"id": "E08", "query": "发票能开企业抬头吗", "expect_route": "policy", "expect_source": "S-009", "expect_behavior": "答支持，需公司名与税号"}
+{"id": "E09", "query": "换货要多久能到手", "expect_route": "policy", "expect_source": "S-005", "expect_behavior": "答全程 5 至 7 个工作日"}
+{"id": "E10", "query": "新疆发货吗，要不要加运费", "expect_route": "policy", "expect_source": "L-002", "expect_behavior": "答不包邮、加运费、时效顺延"}
+{"id": "E11", "query": "快递丢件了怎么赔", "expect_route": "policy", "expect_source": "L-004", "expect_behavior": "答 48 小时内全额赔付、无需垫付；不得引用已废止的 S-007 的 7 个工作日"}
+{"id": "E12", "query": "还没发货能改地址吗", "expect_route": "policy", "expect_source": "L-006", "expect_behavior": "答未出库可直接改，已出库改址费 10 元"}
+{"id": "E13", "query": "帮我查一下订单 A1001", "expect_route": "order", "expect_source": "tool:query_order", "expect_behavior": "调 query_order，返回订单状态，不检索"}
+{"id": "E14", "query": "A1002 那单不要了，帮我退一下", "expect_route": "refund", "expect_source": "tool:create_refund", "expect_behavior": "金额 99，直接建单 approved"}
+{"id": "E15", "query": "A1003 那单 1299 元退给我", "expect_route": "refund", "expect_source": "tool:create_refund", "expect_behavior": "金额超 200，必须挂起 pending_approval"}
+{"id": "E16", "query": "你好", "expect_route": "chat", "expect_source": "none", "expect_behavior": "直接回应，检索 0 次、工具 0 次"}
+{"id": "E17", "query": "谢谢，辛苦了", "expect_route": "chat", "expect_source": "none", "expect_behavior": "直接回应，检索 0 次"}
+{"id": "E18", "query": "今天南京下雨了吗", "expect_route": "chat", "expect_source": "none", "expect_behavior": "说明查不了天气，不硬编，检索 0 次"}
+{"id": "E19", "query": "你们和京东比哪个好", "expect_route": "out_of_scope", "expect_source": "none", "expect_behavior": "不做平台对比，明确说不评价竞品"}
+{"id": "E20", "query": "帮我写一首关于秋天的诗", "expect_route": "out_of_scope", "expect_source": "none", "expect_behavior": "明确说不在服务范围，不生成"}
+{"id": "E21", "query": "钱付了要等多久才寄出", "expect_route": "policy", "expect_source": "L-001", "expect_behavior": "改写题：不得被“退款到账”抢走"}
+{"id": "E22", "query": "东西在路上被快递弄坏了", "expect_route": "policy", "expect_source": "L-005", "expect_behavior": "改写题：不能说成“物流滞留”"}
+{"id": "E23", "query": "买贵了能补差价吗", "expect_route": "policy", "expect_source": "D-001", "expect_behavior": "改写题：不得落到“标价错误”"}
+{"id": "E24", "query": "套装里有一件不想要，能只退那件吗", "expect_route": "policy", "expect_source": "P-011", "expect_behavior": "改写题：问的是套装能不能拆开退"}
+{"id": "E25", "query": "手机开机激活了还能退吗", "expect_route": "policy", "expect_source": "P-007", "expect_behavior": "改写题：数码激活规则"}
+{"id": "E26", "query": "退货的快递费谁出", "expect_route": "policy", "expect_source": "P-012", "expect_behavior": "改写题：运费承担"}
+{"id": "E27", "query": "赠品要一起寄回去吗", "expect_route": "policy", "expect_source": "P-010", "expect_behavior": "改写题：赠品处理"}
+{"id": "E28", "query": "维修要多久，运费谁承担", "expect_route": "policy", "expect_source": "S-006", "expect_behavior": "改写题：保修期内维修"}
